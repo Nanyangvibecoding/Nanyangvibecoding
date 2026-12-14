@@ -25,8 +25,8 @@ WakaTime 接入中 —— 考研结束后上线，数据会从那时开始长。
 
 ## Projects
 
-- 🏠 [xyf.dpdns.org](https://xyf.dpdns.org) — personal website with a 3D vinyl record player, self-hosted on my own VPS
-- ✍️ [blog.xyf.dpdns.org](https://blog.xyf.dpdns.org) — my blog, published through Git
+- 🏠 [xyf.dpdns.org](https://xyf.dpdns.org) — personal website with a 3D vinyl record player, self-hosted on my own VPS （个人网站 · 自建服务器）
+- ✍️ [blog.xyf.dpdns.org](https://blog.xyf.dpdns.org) — my blog, published through Git （博客 · Git 发布）
 
 ## I Mostly Code In
 
@@ -35,10 +35,10 @@ WakaTime 接入中 —— 考研结束后上线，数据会从那时开始长。
 ## More About Me
 
 1. A 21-year-old boy. ♂
-2. Applied Statistics student, aiming for a master's degree. 📐
+2. Applied Statistics student, aiming for a master's degree. 📐 （应用统计在读，考研中）
 3. Interested in photography (Nikon Z30 beginner 📷) and marathon running. 🏃
 4. Know a little Python, HTML. 🐍
-5. KyoAni & Bocchi the Rock! fan. 🎸
+5. KyoAni & Bocchi the Rock! fan. 🎸 （京阿尼与《孤独摇滚！》）
 
 ## My Websites
 
