@@ -65,15 +65,15 @@ No public language data yet — projects coming after the exam.
 
 ### More About Me
 
-1. A 21-year-old boy.♂
+- A 21-year-old boy.♂
 
-2. Applied Statistics student, aiming for a master's degree.📐
+- Applied Statistics student, aiming for a master's degree.📐
 
-3. Interested in photography and marathon running.📷🏃
+- Interested in photography and marathon running.📷🏃
 
-4. Know a little Python, R, C, HTML, MySQL and Markdown.🐍
+- Know a little Python, R, C, HTML, MySQL and Markdown.🐍
 
-5. KyoAni & Bocchi the Rock! fan.🎸
+- KyoAni & Bocchi the Rock! fan.🎸
 
 
 ## Contact me 💬
