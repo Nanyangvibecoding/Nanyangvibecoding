@@ -10,8 +10,8 @@ I'm Kison, an Applied Statistics student from Wenzhou, China.
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nanyangvibecoding&theme=tokyonight)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&theme=tokyonight)
-![GitHub Streak](https://streak-stats.demolab.com/?user=Nanyangvibecoding&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&count_private=true&hide_border=true&bg_color=0B1026&title_color=F5C542&icon_color=E4572E&text_color=D6DEEB)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Nanyangvibecoding&hide_border=true&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&dates=8B93A7&currStreakNum=FFFFFF&sideNums=FFFFFF)
 
 ## I'm an Early 🐤
 
@@ -25,7 +25,7 @@ WakaTime 接入中 —— 考研结束后上线，数据会从那时开始长。
 
 ## I Mostly Code In
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&hide_border=true&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB)
 
 ## More About Me
 
