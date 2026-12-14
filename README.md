@@ -6,22 +6,13 @@ I'm Kison, an Applied Statistics student from Wenzhou, China.
 
 > 按自己的节奏往前走
 
-## About Me 👀
-
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nanyangvibecoding&theme=tokyonight)
-
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&count_private=true&hide_border=true&bg_color=0B1026&title_color=F5C542&icon_color=E4572E&text_color=D6DEEB)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Nanyangvibecoding&hide_border=true&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&dates=8B93A7&currStreakNum=FFFFFF&sideNums=FFFFFF)
 
-## I'm an Early 🐤
+## Projects
 
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nanyangvibecoding&theme=tokyonight&utcOffset=8)
-
-## 📊 This Week I Spent My Time On
-
-```text
-WakaTime 接入中 —— 考研结束后上线，数据会从那时开始长。
-```
+- 🏠 [xyf.dpdns.org](https://xyf.dpdns.org) — personal website with a 3D vinyl record player, self-hosted on my own VPS
+- ✍️ [blog.xyf.dpdns.org](https://blog.xyf.dpdns.org) — my blog, published through Git
 
 ## I Mostly Code In
 
@@ -29,16 +20,9 @@ WakaTime 接入中 —— 考研结束后上线，数据会从那时开始长。
 
 ## More About Me
 
-1. A 21-year-old boy. ♂
-2. Applied Statistics student, aiming for a master's degree. 📐
-3. Interested in photography (Nikon Z30 beginner 📷) and marathon running. 🏃
-4. Know a little Python, HTML. 🐍
-5. KyoAni & Bocchi the Rock! fan. 🎸
-
-## My Websites
-
-- 🏠 [xyf.dpdns.org](https://xyf.dpdns.org)
-- ✍️ [blog.xyf.dpdns.org](https://blog.xyf.dpdns.org)
+1. Applied Statistics student, aiming for a master's degree. 📐
+2. Photography beginner (Nikon Z30 📷), marathon runner. 🏃
+3. KyoAni & Bocchi the Rock! fan. 🎸
 
 ## Contact
 
