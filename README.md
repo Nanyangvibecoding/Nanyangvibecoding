@@ -28,7 +28,7 @@
 ```text
 🕑︎ Time Zone: Asia/Shanghai
 
-WakaTime not connected yet — data will appear here after setup. （考研后接入）
+WakaTime not connected yet — data will appear here after setup.
 ```
 
 
@@ -37,13 +37,13 @@ WakaTime not connected yet — data will appear here after setup. （考研后�
 ```text
 ⏱ AI Coding Time: 0 hrs 0 mins (0.00%)
 
-AI coding stats will appear here after setup. （考研后接入）
+AI coding stats will appear here after setup.
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-No public language data yet — projects coming after the exam. （考完研开始猛猛 Git）
+No public language data yet — projects coming after the exam.
 ```
 
 
@@ -55,13 +55,13 @@ No public language data yet — projects coming after the exam. （考完研开�
 
 1. A 21-year-old boy.♂
 
-2. Applied Statistics student, aiming for a master's degree.📐 （应用统计在读，考研中）
+2. Applied Statistics student, aiming for a master's degree.📐
 
 3. Interested in photography and marathon running.📷🏃
 
 4. Know a little Python, HTML.🐍
 
-5. KyoAni & Bocchi the Rock! fan.🎸 （京阿尼与《孤独摇滚！》）
+5. KyoAni & Bocchi the Rock! fan.🎸
 
 
 ## Contact me 💬
