@@ -12,7 +12,7 @@
 
 <!--START_SECTION:waka-->
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-0%20hrs%200%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-0%20hrs%200%20mins-E4572E?style=flat&labelColor=0B1026)
 
 **I'm an Early 🐤** 
 
@@ -49,7 +49,7 @@ No public language data yet — projects coming after the exam.
 
 
 
- Last Updated on 14/12/2026 16:19:00 UTC
+ Last Updated on 14/12/2026 17:06:27 UTC
 <!--END_SECTION:waka-->
 
 ### Languages and Tools:
@@ -61,7 +61,7 @@ No public language data yet — projects coming after the exam.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
-![Wakatime](https://img.shields.io/badge/Wakatime-0%20hrs%200%20mins-lightgrey?style=for-the-badge&logo=wakatime&logoColor=black)
+![Wakatime](https://img.shields.io/badge/Wakatime-0%20hrs%200%20mins-0B1026?style=for-the-badge&logo=wakatime&logoColor=F5C542)
 
 ### More About Me
 
