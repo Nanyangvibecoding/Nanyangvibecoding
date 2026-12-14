@@ -6,7 +6,7 @@
 
 <div align=center>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nanyangvibecoding&theme=tokyonight" height="150">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nanyangvibecoding&theme=tokyonight" height="150">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&hide_border=true&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB" height="150">
 </div>
 
 <!--START_SECTION:waka-->
