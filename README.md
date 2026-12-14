@@ -9,6 +9,10 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&hide_border=true&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB" height="150">
 </div>
 
+<div align=center>
+<img src="https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B1026&title_color=F5C542&icon_color=E4572E&text_color=D6DEEB&ring_color=F5C542">
+</div>
+
 <!--START_SECTION:waka-->
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-0%20hrs%200%20mins-blue?style=flat)
