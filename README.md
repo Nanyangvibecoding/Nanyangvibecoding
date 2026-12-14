@@ -5,12 +5,12 @@
 ## Aboout Me 👀💦
 
 <div align=center>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nanyangvibecoding&theme=tokyonight" height="150">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&hide_border=true&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB" height="150">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nanyangvibecoding&theme=tokyonight" width="495">
 </div>
 
 <div align=center>
-<img src="https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B1026&title_color=F5C542&icon_color=E4572E&text_color=D6DEEB&ring_color=F5C542">
+<img src="https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&card_width=495&bg_color=0B1026&title_color=F5C542&icon_color=E4572E&text_color=D6DEEB&ring_color=F5C542">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&hide_border=true&card_width=495&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB">
 </div>
 
 <!--START_SECTION:waka-->
