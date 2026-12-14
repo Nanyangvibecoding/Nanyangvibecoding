@@ -1,50 +1,69 @@
-![banner](banner.jpg)
+# Hi there!🥁
 
-# Hi there! 🥁
+<div align=center><img src="banner.jpg" width=500px></div>
 
-I'm Kison, an Applied Statistics student from Wenzhou, China.
+## Aboout Me 👀💦
 
-> 按自己的节奏往前走
+<div align=center>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nanyangvibecoding&theme=tokyonight" height="150">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nanyangvibecoding&theme=tokyonight" height="150">
+</div>
 
-## About Me 👀
+<!--START_SECTION:waka-->
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nanyangvibecoding&theme=tokyonight)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-0%20hrs%200%20mins-blue?style=flat)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&count_private=true&hide_border=true&bg_color=0B1026&title_color=F5C542&icon_color=E4572E&text_color=D6DEEB)
-![GitHub Streak](https://streak-stats.demolab.com/?user=Nanyangvibecoding&hide_border=true&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&dates=8B93A7&currStreakNum=FFFFFF&sideNums=FFFFFF)
-
-## I'm an Early 🐤
-
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nanyangvibecoding&theme=tokyonight&utcOffset=8)
-
-## 📊 This Week I Spent My Time On
+**I'm an Early 🐤** 
 
 ```text
-WakaTime 接入中 —— 考研结束后上线，数据会从那时开始长。
+🌞 Morning                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌆 Daytime                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌃 Evening                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
-## Projects
 
-- 🏠 [xyf.dpdns.org](https://xyf.dpdns.org) — personal website with a 3D vinyl record player, self-hosted on my own VPS （个人网站 · 自建服务器）
-- ✍️ [blog.xyf.dpdns.org](https://blog.xyf.dpdns.org) — my blog, published through Git （博客 · Git 发布）
+📊 **This Week I Spent My Time On** 
 
-## I Mostly Code In
+```text
+🕑︎ Time Zone: Asia/Shanghai
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&hide_border=true&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB)
+WakaTime not connected yet — data will appear here after setup. （考研后接入）
+```
 
-## More About Me
 
-1. A 21-year-old boy. ♂
-2. Applied Statistics student, aiming for a master's degree. 📐 （应用统计在读，考研中）
-3. Interested in photography (Nikon Z30 beginner 📷) and marathon running. 🏃
-4. Know a little Python, HTML. 🐍
-5. KyoAni & Bocchi the Rock! fan. 🎸 （京阿尼与《孤独摇滚！》）
+🤖 **AI Coding This Week** 
 
-## My Websites
+```text
+⏱ AI Coding Time: 0 hrs 0 mins (0.00%)
 
-- 🏠 [xyf.dpdns.org](https://xyf.dpdns.org)
-- ✍️ [blog.xyf.dpdns.org](https://blog.xyf.dpdns.org)
+AI coding stats will appear here after setup. （考研后接入）
+```
 
-## Contact
+**I Mostly Code in Python** 
 
-[Email](mailto:nanyangyiyong@gmail.com) · [Bilibili](https://space.bilibili.com/627215994) · [X](https://x.com/Kison_USA) · [Instagram](https://instagram.com/kison_usa) · [Threads](https://www.threads.net/@pinguuucutex) · [Telegram](https://t.me/n3yang) · [Steam](https://steamcommunity.com/profiles/76561199665525203) · [Unsplash](https://unsplash.com/@nanyangyiyong123)
+```text
+No public language data yet — projects coming after the exam. （考完研开始猛猛 Git）
+```
+
+
+
+ Last Updated on 14/12/2026 16:19:00 UTC
+<!--END_SECTION:waka-->
+
+### More About Me
+
+1. A 21-year-old boy.♂
+
+2. Applied Statistics student, aiming for a master's degree.📐 （应用统计在读，考研中）
+
+3. Interested in photography and marathon running.📷🏃
+
+4. Know a little Python, HTML.🐍
+
+5. KyoAni & Bocchi the Rock! fan.🎸 （京阿尼与《孤独摇滚！》）
+
+
+## Contact me 💬
+
+[Website](https://xyf.dpdns.org)&emsp;[Blog](https://blog.xyf.dpdns.org)&emsp;[Email](mailto:nanyangyiyong@gmail.com)&emsp;[Bilibili](https://space.bilibili.com/627215994)&emsp;[X](https://x.com/Kison_USA)&emsp;[Instagram](https://instagram.com/kison_usa)&emsp;[Threads](https://www.threads.net/@pinguuucutex)&emsp;[Telegram](https://t.me/n3yang)&emsp;[Steam](https://steamcommunity.com/profiles/76561199665525203)&emsp;[Unsplash](https://unsplash.com/@nanyangyiyong123)
