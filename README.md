@@ -1,6 +1,6 @@
 # Hi there!🥁
 
-<div align=center><img src="banner.jpg" width=500px></div>
+<div align=center><img src="banner.png" width=500px></div>
 
 ## Aboout Me 👀💦
 
