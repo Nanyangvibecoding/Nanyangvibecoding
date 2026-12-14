@@ -58,7 +58,11 @@ No public language data yet — projects coming after the exam.
 ### Languages and Tools:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
 ![Wakatime](https://img.shields.io/badge/Wakatime-0%20hrs%200%20mins-lightgrey?style=for-the-badge&logo=wakatime&logoColor=black)
 
@@ -70,7 +74,7 @@ No public language data yet — projects coming after the exam.
 
 3. Interested in photography and marathon running.📷🏃
 
-4. Know a little Python, HTML.🐍
+4. Know a little Python, R, C, HTML, MySQL and Markdown.🐍
 
 5. KyoAni & Bocchi the Rock! fan.🎸
 
