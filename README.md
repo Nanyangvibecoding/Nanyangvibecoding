@@ -69,7 +69,6 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 | 🚂 **云窗慢车** | Cozy train focus game, Spirit City style | Godot · Blender · GDScript |
 | 🌐 **[xyf.dpdns.org](https://xyf.dpdns.org)** | Personal site, Japanese vinyl record theme | HTML · CSS · JS · Nginx |
 | ✍️ **[Blog](https://blog.xyf.dpdns.org)** | Notes on stats, AI tooling & life | Python · Markdown |
-| 📈 **Thesis** | Low-carbon logistics × digital economy in Zhejiang | Python · R · LaTeX |
 
 **I Mostly Code in HTML** 
 
