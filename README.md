@@ -117,7 +117,7 @@ Notes on statistics, AI tooling & life, updated weekly.
 <table>
 <tr>
 <td width="38%" valign="middle" align="center">
-<img src="nijika-anim.gif" width="230" alt="Nijika Ijichi, my personal AI agent">
+<img src="nijika-full.gif" width="230" alt="Nijika Ijichi, my personal AI agent">
 </td>
 <td width="62%" valign="middle">
 
