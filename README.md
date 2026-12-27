@@ -115,7 +115,7 @@ HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
 
 ## Contact me 💬
 
-[Website](https://xyf.dpdns.org)&emsp;[Blog](https://blog.xyf.dpdns.org)&emsp;[Email](mailto:nanyangyiyong@gmail.com)&emsp;[Bilibili](https://space.bilibili.com/627215994)&emsp;[X](https://x.com/Kison_USA)&emsp;[Instagram](https://instagram.com/kison_usa)&emsp;[Threads](https://www.threads.net/@pinguuucutex)&emsp;[Telegram](https://t.me/n3yang)&emsp;[Steam](https://steamcommunity.com/profiles/76561199665525203)&emsp;[Unsplash](https://unsplash.com/@nanyangyiyong123)
+[Website](https://xyf.dpdns.org)&emsp;[Blog](https://blog.xyf.dpdns.org)&emsp;[Email](mailto:nanyangyiyong@gmail.com)&emsp;[Bilibili](https://space.bilibili.com/627215994)&emsp;[X](https://x.com/YangN40504)&emsp;[Instagram](https://instagram.com/kison_usa)&emsp;[Threads](https://www.threads.net/@pinguuucutex)&emsp;[Telegram](https://t.me/n3yang)&emsp;[Steam](https://steamcommunity.com/profiles/76561199665525203)&emsp;[Unsplash](https://unsplash.com/@nanyangyiyong123)
 
 ## 🧰 Tech Stack & Daily Tools
 
