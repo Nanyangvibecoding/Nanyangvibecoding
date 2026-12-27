@@ -12,7 +12,6 @@
 <img src="https://img.shields.io/github/stars/Nanyangvibecoding?style=for-the-badge&label=Stars&labelColor=0B1026&color=F5C542">
 <img src="https://img.shields.io/github/followers/Nanyangvibecoding?style=for-the-badge&label=Followers&labelColor=0B1026&color=E4572E">
 <img src="https://img.shields.io/badge/Repos-6-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
-<img src="https://img.shields.io/badge/Contributions-64-0B1026?style=for-the-badge&labelColor=0B1026&color=E4572E">
 <img src="https://img.shields.io/badge/Following-14-0B1026?style=for-the-badge&labelColor=0B1026&color=F5C542">
 <img src="https://streak-stats.demolab.com?user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
 
@@ -22,8 +21,6 @@
 
 
 <!--START_SECTION:waka-->
-
-![AI Tokens](https://img.shields.io/badge/AI%20Tokens%20This%20Week-469.3K-E4572E?style=flat&labelColor=0B1026)
 
 **I'm a Night 🦉** 
 
@@ -92,11 +89,6 @@ Notes on statistics, AI tooling & life, updated weekly.
 <img src="https://raw.githubusercontent.com/Nanyangvibecoding/wakatime-box-runner/main/languages.svg" width="40%" alt="Languages">
 </div>
 
-**I Mostly Code in HTML** 
-
-```text
-HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
-```
 
 
 
@@ -111,8 +103,6 @@ HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
 - Applied Statistics student, aiming for a master's degree.📐
 
 - Interested in photography and marathon running.📷🏃
-
-- Know a little Python, R, C, HTML, MySQL and Markdown.🐍
 
 - KyoAni & Bocchi the Rock! fan.🎸
 
