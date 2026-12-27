@@ -178,6 +178,10 @@ Notes on statistics, AI tooling & life, updated weekly.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
+> *"In God we trust. All others must bring data."*
+>
+> — **W. Edwards Deming**
+
 <div align=center><img src="https://komarev.com/ghpvc/?username=Nanyangvibecoding&label=Profile%20Views&color=E4572E&style=flat-square&labelColor=0B1026" alt="Profile Views"></div>
 
 <div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:E4572E,100:F5C542&height=120&section=footer&text=Thanks+for+visiting!&fontColor=D6DEEB&fontSize=24" width=100%></div>
