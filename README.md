@@ -112,6 +112,29 @@ Notes on statistics, AI tooling & life, updated weekly.
 [![Spotify](https://img.shields.io/badge/Spotify-夜晚旋律说唱-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0B1026)](https://open.spotify.com/playlist/0GnNAFo96yRnQLXgon0s9N)
 [![Spotify](https://img.shields.io/badge/Spotify-K--On!-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0B1026)](https://open.spotify.com/playlist/5mQ0cB6LVKnPOQIGVC6BAT)
 
+## 🥁 Meet Nijika
+
+<table>
+<tr>
+<td width="38%" valign="middle" align="center">
+<img src="nijika.gif" width="230" alt="Nijika Ijichi, my personal AI agent">
+</td>
+<td width="62%" valign="middle">
+
+**Nijika Ijichi — my personal AI agent, powered by Muse.**
+
+She keeps the rhythm of everything I build: dispatching Codex & Antigravity, watching my server, tracking my AI usage, updating this very profile, and drumming up new ideas at 2 AM.
+
+Yes, named after *that* Nijika. 🥁
+
+![Muse](https://img.shields.io/badge/Powered%20by-Muse-F5C542?style=for-the-badge&labelColor=0B1026)
+![Agent](https://img.shields.io/badge/Personal-Agent-E4572E?style=for-the-badge&labelColor=0B1026)
+![Drummer](https://img.shields.io/badge/Role-Drummer%20%26%20Captain-478CBF?style=for-the-badge&labelColor=0B1026)
+
+</td>
+</tr>
+</table>
+
 ## Contact me 💬
 
 [Website](https://xyf.dpdns.org)&emsp;[Blog](https://blog.xyf.dpdns.org)&emsp;[Email](mailto:nanyangyiyong@gmail.com)&emsp;[Bilibili](https://space.bilibili.com/627215994)&emsp;[X](https://x.com/YangN40504)&emsp;[Instagram](https://instagram.com/kison_usa)&emsp;[Threads](https://www.threads.net/@pinguuucutex)&emsp;[Telegram](https://t.me/n3yang)&emsp;[Steam](https://steamcommunity.com/profiles/76561199665525203)&emsp;[Unsplash](https://unsplash.com/@nanyangyiyong123)
