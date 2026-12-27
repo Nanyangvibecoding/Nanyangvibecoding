@@ -49,11 +49,35 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 <table>
 <tr>
 <td width="55%" valign="top">
-<img src="now-building.svg" width="100%" alt="Cloud-Window Slow Train">
+
+### 🚂 Cloud-Window Slow Train
+
+A cozy train focus game inspired by *Spirit City*: ride a slow train, mix lo-fi & rain sounds, decorate your carriage, watch the world roll by.
+
+- 🎮 Engine: Godot 4
+- 🧊 Art: Blender
+- 🤖 Built with: Codex + Antigravity
+- 📍 Status: In development, MVP playable, polishing art
+
+`Progress █████░░░░░ 50%`
+
 </td>
 <td width="45%" valign="top">
-<a href="https://xyf.dpdns.org"><img src="site-card.svg" width="100%" alt="xyf.dpdns.org"></a>
-<a href="https://blog.xyf.dpdns.org"><img src="blog-card.svg" width="100%" alt="Blog"></a>
+
+### 🌐 [xyf.dpdns.org](https://xyf.dpdns.org)
+
+Personal site with a Japanese vinyl record theme, dark by default.
+
+`HTML · CSS · JS · Nginx` · 🟢 Live
+
+---
+
+### ✍️ [Blog](https://blog.xyf.dpdns.org)
+
+Notes on statistics, AI tooling & life, updated weekly.
+
+`Python · Markdown` · 🟢 Live
+
 </td>
 </tr>
 </table>
