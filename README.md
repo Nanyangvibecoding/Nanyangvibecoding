@@ -5,9 +5,11 @@
 ## Aboout Me 👀💦
 
 <div align=center>
-<img src="https://github-readme-stats.vercel.app/api?username=Nanyangvibecoding&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&card_width=495&bg_color=0B1026&title_color=F5C542&icon_color=E4572E&text_color=D6DEEB&ring_color=F5C542">
+<img src="https://img.shields.io/github/stars/Nanyangvibecoding?style=for-the-badge&label=Stars&labelColor=0B1026&color=F5C542">
+<img src="https://img.shields.io/github/followers/Nanyangvibecoding?style=for-the-badge&label=Followers&labelColor=0B1026&color=E4572E">
+<img src="https://img.shields.io/badge/Repos-6-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
 <img src="https://streak-stats.demolab.com?user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=compact&langs_count=8&hide_border=true&card_width=495&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB">
+
 </div>
 
 <!--START_SECTION:waka-->
