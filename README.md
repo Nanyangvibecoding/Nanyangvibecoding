@@ -2,7 +2,7 @@
 
 <div align=center><img src="banner.png" width=500px></div>
 
-<div align=center><img src="typing.svg" width="620" alt="Hi, I'm Kison"></div>
+<div align=center><img src="typing.gif" width="620" alt="Hi, I'm Kison"></div>
 
 ## Aboout Me 👀💦
 
