@@ -12,15 +12,15 @@
 
 <!--START_SECTION:waka-->
 
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-0%20hrs%200%20mins-E4572E?style=flat&labelColor=0B1026)
+![AI Tokens](https://img.shields.io/badge/AI%20Tokens%20This%20Week-469.3K-E4572E?style=flat&labelColor=0B1026)
 
-**I'm an Early 🐤** 
+**I'm a Night 🦉** 
 
 ```text
-🌞 Morning                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌞 Morning                1 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
 🌆 Daytime                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌃 Evening                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌃 Evening                6 commits           ██████░░░░░░░░░░░░░░░░░░░   27.27 % 
+🌙 Night                 15 commits           █████████████████░░░░░░░░   68.18 % 
 ```
 
 
@@ -29,27 +29,30 @@
 ```text
 🕑︎ Time Zone: Asia/Shanghai
 
-WakaTime not connected yet — data will appear here after setup.
+🤖 Top AI Model: GPT (100.0%)
+🖥️ Top Editor: Codex CLI (48.3%)
+🔤 Tokens In: 457.3K
+🔤 Tokens Out: 12.0K
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 0 hrs 0 mins (0.00%)
+⏱ AI Tokens: 469.3K (457.3K in / 12.0K out)
 
-AI coding stats will appear here after setup.
+Vibe coding with Antigravity & Codex, tracked by WakaTime.
 ```
 
-**I Mostly Code in Python** 
+**I Mostly Code in HTML** 
 
 ```text
-No public language data yet — projects coming after the exam.
+HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
 ```
 
 
 
- Last Updated on 15/12/2026 02:12:19 UTC
+ Last Updated on 27/12/2026 06:55:17 UTC
 <!--END_SECTION:waka-->
 
 ### Languages and Tools:
@@ -61,7 +64,7 @@ No public language data yet — projects coming after the exam.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
-![Wakatime](https://img.shields.io/badge/Wakatime-0%20hrs%200%20mins-0B1026?style=for-the-badge&logo=wakatime&logoColor=F5C542)
+![Wakatime](https://img.shields.io/badge/Wakatime-469.3K%20tokens-0B1026?style=for-the-badge&logo=wakatime&logoColor=F5C542)
 
 ### More About Me
 
