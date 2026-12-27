@@ -1,3 +1,5 @@
+<div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C542,50:E4572E,100:0B1026&height=110&section=header&text=&fontColor=D6DEEB" width=100%></div>
+
 # Hi there!🥁
 
 <div align=center><img src="banner.png" width=500px></div>
@@ -17,6 +19,8 @@
 </div>
 
 <div align=center><img src="https://raw.githubusercontent.com/Nanyangvibecoding/Nanyangvibecoding/output/snake.svg" alt="Contribution Snake"></div>
+
+<div align=center><img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contribution Calendar"></div>
 
 <!--START_SECTION:waka-->
 
@@ -170,5 +174,7 @@ HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+<div align=center><img src="https://komarev.com/ghpvc/?username=Nanyangvibecoding&label=Profile%20Views&color=E4572E&style=flat-square&labelColor=0B1026" alt="Profile Views"></div>
 
 <div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:E4572E,100:F5C542&height=120&section=footer&text=Thanks+for+visiting!&fontColor=D6DEEB&fontSize=24" width=100%></div>
