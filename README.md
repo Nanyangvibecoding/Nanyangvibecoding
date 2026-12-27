@@ -4,7 +4,7 @@
 
 <div align=center><img src="banner.png" width=500px></div>
 
-<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5C542&center=true&vCenter=true&width=620&lines=Applied+Statistics+Student+%F0%9F%93%8A;Vibe+Coding+with+Antigravity+%26+Codex+%F0%9F%A4%96;Building+%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6+%F0%9F%9A%82;Moving+at+my+own+pace+%F0%9F%A5%81" alt="Typing SVG"></div>
+<div align=center><img src="typing.svg" width="620" alt="Typing"></div>
 
 ## Aboout Me 👀💦
 
