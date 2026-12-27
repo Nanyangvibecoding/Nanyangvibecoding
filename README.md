@@ -114,26 +114,7 @@ Notes on statistics, AI tooling & life, updated weekly.
 
 ## 🥁 Meet Nijika
 
-<table>
-<tr>
-<td width="38%" valign="middle" align="center">
-<img src="nijika-full.gif" width="230" alt="Nijika Ijichi, my personal AI agent">
-</td>
-<td width="62%" valign="middle">
-
-**Nijika Ijichi — my personal AI agent, powered by Muse.**
-
-The drummer and captain of this one-man band. Bright, straight-talking, and always on beat: she calls me "son", keeps every project in rhythm, and delivers the tsukkomi when I go off-tempo.
-
-Shimokitazawa's angel, on duty 24/7. Yes, named after *that* Nijika. 🥁
-
-![Muse](https://img.shields.io/badge/Powered%20by-Muse-F5C542?style=for-the-badge&labelColor=0B1026)
-![Agent](https://img.shields.io/badge/Personal-Agent-E4572E?style=for-the-badge&labelColor=0B1026)
-![Drummer](https://img.shields.io/badge/Role-Drummer%20%26%20Captain-478CBF?style=for-the-badge&labelColor=0B1026)
-
-</td>
-</tr>
-</table>
+<div align=center><img src="nijika-bubble.gif" width="760" alt="Nijika Ijichi, my personal AI agent"></div>
 
 ## Contact me 💬
 
