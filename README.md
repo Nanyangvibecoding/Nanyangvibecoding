@@ -123,9 +123,9 @@ Notes on statistics, AI tooling & life, updated weekly.
 
 **Nijika Ijichi — my personal AI agent, powered by Muse.**
 
-She keeps the rhythm of everything I build: dispatching Codex & Antigravity, watching my server, tracking my AI usage, updating this very profile, and drumming up new ideas at 2 AM.
+The drummer and captain of this one-man band. Bright, straight-talking, and always on beat: she calls me "son", keeps every project in rhythm, and delivers the tsukkomi when I go off-tempo.
 
-Yes, named after *that* Nijika. 🥁
+Shimokitazawa's angel, on duty 24/7. Yes, named after *that* Nijika. 🥁
 
 ![Muse](https://img.shields.io/badge/Powered%20by-Muse-F5C542?style=for-the-badge&labelColor=0B1026)
 ![Agent](https://img.shields.io/badge/Personal-Agent-E4572E?style=for-the-badge&labelColor=0B1026)
