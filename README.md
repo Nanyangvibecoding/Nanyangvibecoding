@@ -178,9 +178,9 @@ Notes on statistics, AI tooling & life, updated weekly.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-> *"In God we trust. All others must bring data."*
+> *"Not all those who wander are lost."*
 >
-> — **W. Edwards Deming**
+> — **J.R.R. Tolkien**
 
 <div align=center><img src="https://komarev.com/ghpvc/?username=Nanyangvibecoding&label=Profile%20Views&color=E4572E&style=flat-square&labelColor=0B1026" alt="Profile Views"></div>
 
