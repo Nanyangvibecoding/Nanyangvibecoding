@@ -46,29 +46,46 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 
 🚂 **Now Building** 
 
-<div align=center>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,100:E4572E&height=90&text=%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6%20%C2%B7%20Cloud-Window%20Slow%20Train&fontColor=F5C542&fontSize=26&desc=A%20cozy%20train%20focus%20game%20inspired%20by%20Spirit%20City&descColor=D6DEEB&descSize=14&descAlignY=72" width=100%>
-</div>
-
-```text
-🚂 云窗慢车 Cloud-Window Slow Train
-   A cozy focus game: ride a slow train, mix lo-fi & rain,
-   decorate your carriage, watch the world roll by.
-   🎮 Godot 4 · 🧊 Blender · 🤖 Codex + Antigravity
-   Progress ██████████░░░░░░░░░░ 50%  MVP playable, polishing art
-```
+<table>
+<tr>
+<td width="55%" valign="top">
 
 <div align=center>
-<img src="https://img.shields.io/badge/Status-In%20Development-E4572E?style=for-the-badge&labelColor=0B1026">
-<img src="https://img.shields.io/badge/Engine-Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white&labelColor=0B1026">
-<img src="https://img.shields.io/badge/Art-Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white&labelColor=0B1026">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,100:E4572E&height=80&text=%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6&fontColor=F5C542&fontSize=30&desc=Cloud-Window%20Slow%20Train&descColor=D6DEEB&descSize=15&descAlignY=74" width=100%>
 </div>
 
-| Project | What | Stack |
-|---|---|---|
-| 🚂 **云窗慢车** | Cozy train focus game, Spirit City style | Godot · Blender · GDScript |
-| 🌐 **[xyf.dpdns.org](https://xyf.dpdns.org)** | Personal site, Japanese vinyl record theme | HTML · CSS · JS · Nginx |
-| ✍️ **[Blog](https://blog.xyf.dpdns.org)** | Notes on stats, AI tooling & life | Python · Markdown |
+**A cozy train focus game** inspired by *Spirit City*: ride a slow train, mix lo-fi & rain sounds, decorate your carriage, watch the world roll by.
+
+🎮 Godot 4 · 🧊 Blender · 🤖 Codex + Antigravity
+
+`Progress █████░░░░░ 50% · MVP playable, polishing art`
+
+<img src="https://img.shields.io/badge/Status-In%20Development-E4572E?style=flat-square&labelColor=0B1026">
+<img src="https://img.shields.io/badge/Engine-Godot%204-478CBF?style=flat-square&logo=godotengine&logoColor=white&labelColor=0B1026">
+<img src="https://img.shields.io/badge/Art-Blender-F5792A?style=flat-square&logo=blender&logoColor=white&labelColor=0B1026">
+
+</td>
+<td width="45%" valign="top">
+
+### 🌐 [xyf.dpdns.org](https://xyf.dpdns.org)
+Personal site with a Japanese vinyl record theme.
+
+`HTML · CSS · JS · Nginx`
+
+<img src="https://img.shields.io/badge/Status-Live-2EA44F?style=flat-square&labelColor=0B1026">
+
+---
+
+### ✍️ [Blog](https://blog.xyf.dpdns.org)
+Notes on statistics, AI tooling & life.
+
+`Python · Markdown`
+
+<img src="https://img.shields.io/badge/Status-Live-2EA44F?style=flat-square&labelColor=0B1026">
+
+</td>
+</tr>
+</table>
 
 **I Mostly Code in HTML** 
 
