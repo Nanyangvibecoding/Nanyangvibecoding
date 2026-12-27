@@ -87,6 +87,11 @@ Notes on statistics, AI tooling & life, updated weekly.
 </tr>
 </table>
 
+<div align=center>
+<img src="https://raw.githubusercontent.com/Nanyangvibecoding/wakatime-box-runner/main/ai-trend.svg" width="58%" alt="AI Tokens Trend">
+<img src="https://raw.githubusercontent.com/Nanyangvibecoding/wakatime-box-runner/main/languages.svg" width="40%" alt="Languages">
+</div>
+
 **I Mostly Code in HTML** 
 
 ```text
