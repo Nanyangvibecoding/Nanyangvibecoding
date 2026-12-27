@@ -44,7 +44,7 @@
 Vibe coding with Antigravity & Codex, tracked by WakaTime.
 ```
 
-🚂 **Now Building** 
+**Now Building**
 
 <table>
 <tr>
@@ -52,23 +52,8 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 <img src="now-building.svg" width="100%" alt="Cloud-Window Slow Train">
 </td>
 <td width="45%" valign="top">
-
-### 🌐 [xyf.dpdns.org](https://xyf.dpdns.org)
-Personal site with a Japanese vinyl record theme.
-
-`HTML · CSS · JS · Nginx`
-
-<img src="https://img.shields.io/badge/Status-Live-2EA44F?style=flat-square&labelColor=0B1026">
-
----
-
-### ✍️ [Blog](https://blog.xyf.dpdns.org)
-Notes on statistics, AI tooling & life.
-
-`Python · Markdown`
-
-<img src="https://img.shields.io/badge/Status-Live-2EA44F?style=flat-square&labelColor=0B1026">
-
+<a href="https://xyf.dpdns.org"><img src="site-card.svg" width="100%" alt="xyf.dpdns.org"></a>
+<a href="https://blog.xyf.dpdns.org"><img src="blog-card.svg" width="100%" alt="Blog"></a>
 </td>
 </tr>
 </table>
