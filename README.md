@@ -39,16 +39,37 @@
 🖥️ Top Editor: Codex CLI (48.3%)
 🔤 Tokens In: 457.3K
 🔤 Tokens Out: 12.0K
-```
-
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Tokens: 469.3K (457.3K in / 12.0K out)
+⚡ Total Tokens: 469.3K
 
 Vibe coding with Antigravity & Codex, tracked by WakaTime.
 ```
+
+🚂 **Now Building** 
+
+<div align=center>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,100:E4572E&height=90&text=%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6%20%C2%B7%20Cloud-Window%20Slow%20Train&fontColor=F5C542&fontSize=26&desc=A%20cozy%20train%20focus%20game%20inspired%20by%20Spirit%20City&descColor=D6DEEB&descSize=14&descAlignY=72" width=100%>
+</div>
+
+```text
+🚂 云窗慢车 Cloud-Window Slow Train
+   A cozy focus game: ride a slow train, mix lo-fi & rain,
+   decorate your carriage, watch the world roll by.
+   🎮 Godot 4 · 🧊 Blender · 🤖 Codex + Antigravity
+   Progress ██████████░░░░░░░░░░ 50%  MVP playable, polishing art
+```
+
+<div align=center>
+<img src="https://img.shields.io/badge/Status-In%20Development-E4572E?style=for-the-badge&labelColor=0B1026">
+<img src="https://img.shields.io/badge/Engine-Godot%204-478CBF?style=for-the-badge&logo=godotengine&logoColor=white&labelColor=0B1026">
+<img src="https://img.shields.io/badge/Art-Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white&labelColor=0B1026">
+</div>
+
+| Project | What | Stack |
+|---|---|---|
+| 🚂 **云窗慢车** | Cozy train focus game, Spirit City style | Godot · Blender · GDScript |
+| 🌐 **[xyf.dpdns.org](https://xyf.dpdns.org)** | Personal site, Japanese vinyl record theme | HTML · CSS · JS · Nginx |
+| ✍️ **[Blog](https://blog.xyf.dpdns.org)** | Notes on stats, AI tooling & life | Python · Markdown |
+| 📈 **Thesis** | Low-carbon logistics × digital economy in Zhejiang | Python · R · LaTeX |
 
 **I Mostly Code in HTML** 
 
