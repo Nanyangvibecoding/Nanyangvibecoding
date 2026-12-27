@@ -2,7 +2,7 @@
 
 <div align=center><img src="banner.png" width=500px></div>
 
-<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5C542&center=true&vCenter=true&width=620&lines=Applied+Statistics+Student+%F0%9F%93%8A;Vibe+Coding+with+Antigravity+%26+Codex+%F0%9F%A4%96;Building+%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6+%F0%9F%9A%82;Moving+at+my+own+pace+%F0%9F%A5%81" alt="Typing SVG"></div>
+<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=F5C542&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I%27m+Kison+%F0%9F%A5%81;Applied+Statistics+Student+%F0%9F%93%8A;Now+Building%3A+%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6+%F0%9F%9A%82;Vibe+Coding+with+Antigravity+%26+Codex+%F0%9F%A4%96;Moving+at+my+own+pace+%E2%9C%A8" alt="Typing SVG"></div>
 
 ## Aboout Me 👀💦
 
