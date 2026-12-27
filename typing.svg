@@ -1,0 +1,11 @@
+<svg width="700" height="54" viewBox="0 0 700 54" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hi, I'm Kison">
+<style>.t{font-family:'Fira Code',Consolas,monospace;font-size:25px;font-weight:700;fill:#F5C542}</style>
+<g text-anchor="middle">
+<text class="t" x="350" y="36" opacity="0">Hi, I'm Kison 🥁<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.16;0.2;1" dur="15s" repeatCount="indefinite"/></text>
+<text class="t" x="350" y="36" opacity="0">Applied Statistics Student 📊<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2;0.24;0.36;0.4;1" dur="15s" repeatCount="indefinite"/></text>
+<text class="t" x="350" y="36" opacity="0">Now Building: Cloud-Window Slow Train 🚂<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.44;0.56;0.6;1" dur="15s" repeatCount="indefinite"/></text>
+<text class="t" x="350" y="36" opacity="0">Vibe Coding with Antigravity &amp; Codex 🤖<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6;0.64;0.76;0.8;1" dur="15s" repeatCount="indefinite"/></text>
+<text class="t" x="350" y="36" opacity="0">Moving at my own pace ✨<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.8;0.84;0.96;1" dur="15s" repeatCount="indefinite"/></text>
+</g>
+<rect x="648" y="14" width="3" height="28" fill="#F5C542"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
+</svg>

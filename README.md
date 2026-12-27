@@ -2,7 +2,7 @@
 
 <div align=center><img src="banner.png" width=500px></div>
 
-<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=F5C542&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I%27m+Kison+%F0%9F%A5%81;Applied+Statistics+Student+%F0%9F%93%8A;Now+Building%3A+%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6+%F0%9F%9A%82;Vibe+Coding+with+Antigravity+%26+Codex+%F0%9F%A4%96;Moving+at+my+own+pace+%E2%9C%A8" alt="Typing SVG"></div>
+<div align=center><img src="typing.svg" width="620" alt="Hi, I'm Kison"></div>
 
 ## Aboout Me 👀💦
 
@@ -10,6 +10,8 @@
 <img src="https://img.shields.io/github/stars/Nanyangvibecoding?style=for-the-badge&label=Stars&labelColor=0B1026&color=F5C542">
 <img src="https://img.shields.io/github/followers/Nanyangvibecoding?style=for-the-badge&label=Followers&labelColor=0B1026&color=E4572E">
 <img src="https://img.shields.io/badge/Repos-6-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
+<img src="https://img.shields.io/badge/Contributions-64-0B1026?style=for-the-badge&labelColor=0B1026&color=E4572E">
+<img src="https://img.shields.io/badge/Following-14-0B1026?style=for-the-badge&labelColor=0B1026&color=F5C542">
 <img src="https://streak-stats.demolab.com?user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
 
 </div>
