@@ -113,6 +113,11 @@ HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
 - KyoAni & Bocchi the Rock! fan.🎸
 
 
+🎧 **On Spotify**
+
+[![Spotify](https://img.shields.io/badge/Spotify-夜晚旋律说唱-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0B1026)](https://open.spotify.com/playlist/0GnNAFo96yRnQLXgon0s9N)
+[![Spotify](https://img.shields.io/badge/Spotify-K--On!-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0B1026)](https://open.spotify.com/playlist/5mQ0cB6LVKnPOQIGVC6BAT)
+
 ## Contact me 💬
 
 [Website](https://xyf.dpdns.org)&emsp;[Blog](https://blog.xyf.dpdns.org)&emsp;[Email](mailto:nanyangyiyong@gmail.com)&emsp;[Bilibili](https://space.bilibili.com/627215994)&emsp;[X](https://x.com/YangN40504)&emsp;[Instagram](https://instagram.com/kison_usa)&emsp;[Threads](https://www.threads.net/@pinguuucutex)&emsp;[Telegram](https://t.me/n3yang)&emsp;[Steam](https://steamcommunity.com/profiles/76561199665525203)&emsp;[Unsplash](https://unsplash.com/@nanyangyiyong123)
