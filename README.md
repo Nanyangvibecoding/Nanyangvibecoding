@@ -114,7 +114,7 @@ Notes on statistics, AI tooling & life, updated weekly.
 
 ## 🥁 Meet Nijika
 
-<div align=center><img src="nijika-pixel2.svg" width="760" alt="Nijika Ijichi, my personal AI agent"></div>
+<div align=center><img src="nijika-card.svg" width="760" alt="Nijika Ijichi, my personal AI agent"></div>
 
 ## Contact me 💬
 
