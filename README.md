@@ -2,6 +2,8 @@
 
 <div align=center><img src="banner.png" width=500px></div>
 
+<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5C542&center=true&vCenter=true&width=620&lines=Applied+Statistics+Student+%F0%9F%93%8A;Vibe+Coding+with+Antigravity+%26+Codex+%F0%9F%A4%96;Building+%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6+%F0%9F%9A%82;Moving+at+my+own+pace+%F0%9F%A5%81" alt="Typing SVG"></div>
+
 ## Aboout Me 👀💦
 
 <div align=center>
@@ -11,6 +13,8 @@
 <img src="https://streak-stats.demolab.com?user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
 
 </div>
+
+<div align=center><img src="https://raw.githubusercontent.com/Nanyangvibecoding/Nanyangvibecoding/output/snake.svg" alt="Contribution Snake"></div>
 
 <!--START_SECTION:waka-->
 
@@ -132,3 +136,5 @@ HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+<div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:E4572E,100:F5C542&height=120&section=footer&text=Thanks+for+visiting!&fontColor=D6DEEB&fontSize=24" width=100%></div>
