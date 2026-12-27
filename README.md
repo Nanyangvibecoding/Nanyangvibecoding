@@ -57,6 +57,24 @@ HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
  Last Updated on 27/12/2026 06:55:17 UTC
 <!--END_SECTION:waka-->
 
+
+### More About Me
+
+- A 21-year-old boy.♂
+
+- Applied Statistics student, aiming for a master's degree.📐
+
+- Interested in photography and marathon running.📷🏃
+
+- Know a little Python, R, C, HTML, MySQL and Markdown.🐍
+
+- KyoAni & Bocchi the Rock! fan.🎸
+
+
+## Contact me 💬
+
+[Website](https://xyf.dpdns.org)&emsp;[Blog](https://blog.xyf.dpdns.org)&emsp;[Email](mailto:nanyangyiyong@gmail.com)&emsp;[Bilibili](https://space.bilibili.com/627215994)&emsp;[X](https://x.com/Kison_USA)&emsp;[Instagram](https://instagram.com/kison_usa)&emsp;[Threads](https://www.threads.net/@pinguuucutex)&emsp;[Telegram](https://t.me/n3yang)&emsp;[Steam](https://steamcommunity.com/profiles/76561199665525203)&emsp;[Unsplash](https://unsplash.com/@nanyangyiyong123)
+
 ## 🧰 Tech Stack & Daily Tools
 
 ### Languages & Data
@@ -114,20 +132,3 @@ HTML 93.49% · Python 4.36% · JavaScript 1.97% · CSS 0.18%
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### More About Me
-
-- A 21-year-old boy.♂
-
-- Applied Statistics student, aiming for a master's degree.📐
-
-- Interested in photography and marathon running.📷🏃
-
-- Know a little Python, R, C, HTML, MySQL and Markdown.🐍
-
-- KyoAni & Bocchi the Rock! fan.🎸
-
-
-## Contact me 💬
-
-[Website](https://xyf.dpdns.org)&emsp;[Blog](https://blog.xyf.dpdns.org)&emsp;[Email](mailto:nanyangyiyong@gmail.com)&emsp;[Bilibili](https://space.bilibili.com/627215994)&emsp;[X](https://x.com/Kison_USA)&emsp;[Instagram](https://instagram.com/kison_usa)&emsp;[Threads](https://www.threads.net/@pinguuucutex)&emsp;[Telegram](https://t.me/n3yang)&emsp;[Steam](https://steamcommunity.com/profiles/76561199665525203)&emsp;[Unsplash](https://unsplash.com/@nanyangyiyong123)
