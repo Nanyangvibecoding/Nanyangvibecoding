@@ -4,7 +4,9 @@ gist=json.load(urllib.request.urlopen(req,timeout=30))
 c=list(gist['files'].values())[0]['content']
 def grab(label):
     m=re.search(label+r'\.+ *(.+)',c); return m.group(1).strip() if m else ''
-model,editor=grab('Model'),grab('Editor')
+def fmt(v):
+    m=re.match(r'(.+?)\.+([\d.]+%)',v); return f"{m.group(1).strip()} ({m.group(2)})" if m else v
+model,editor=fmt(grab('Model')),fmt(grab('Editor'))
 tin,tout=grab('Tokens in'),grab('Tokens out')
 def num(s):
     m=re.match(r'([\d.]+)([KM]?)',s); v=float(m.group(1)); return v*(1000 if m.group(2)=='K' else 1000000 if m.group(2)=='M' else 1)

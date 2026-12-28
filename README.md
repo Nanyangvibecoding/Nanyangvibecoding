@@ -37,8 +37,8 @@
 ```text
 🕑︎ Time Zone: Asia/Shanghai
 
-🤖 Top AI Model: GPT .....................100.0%
-🖥️ Top Editor: Codex CLI ................38.1%
+🤖 Top AI Model: GPT (100.0%)
+🖥️ Top Editor: Codex CLI (38.1%)
 🔤 Tokens In: 563.7K
 🔤 Tokens Out: 26.1K
 ⚡ Total Tokens: 589.8K
@@ -92,7 +92,7 @@ Notes on statistics, AI tooling & life, updated weekly.
 
 
 
- Last Updated on 28/12/2026 02:24:52 UTC
+ Last Updated on 28/12/2026 02:24:57 UTC
 <!--END_SECTION:waka-->
 
 
