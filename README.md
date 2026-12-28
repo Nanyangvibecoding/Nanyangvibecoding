@@ -37,11 +37,11 @@
 ```text
 🕑︎ Time Zone: Asia/Shanghai
 
-🤖 Top AI Model: GPT (100.0%)
-🖥️ Top Editor: Codex CLI (38.1%)
-🔤 Tokens In: 563.7K
-🔤 Tokens Out: 26.1K
-⚡ Total Tokens: 589.8K
+🤖 Top AI Model: GPT (71.8%)
+🖥️ Top Editor: Codex Vscode (46.7%)
+🔤 Tokens In: 6.8M
+🔤 Tokens Out: 811.7K
+⚡ Total Tokens: 7.61M
 
 Vibe coding with Antigravity & Codex, tracked by WakaTime.
 ```
@@ -92,7 +92,7 @@ Notes on statistics, AI tooling & life, updated weekly.
 
 
 
- Last Updated on 28/12/2026 02:24:57 UTC
+ Last Updated on 28/12/2026 13:33:24 UTC
 <!--END_SECTION:waka-->
 
 
