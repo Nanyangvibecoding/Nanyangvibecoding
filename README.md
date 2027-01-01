@@ -52,6 +52,17 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 <tr>
 <td width="55%" valign="top">
 
+### 📡 [FirstSignal 先声](https://github.com/Nanyangvibecoding/FirstSignal)
+
+A minimalist AI signal radar living in your menu bar / system tray. It watches first-party AI sources and open-source communities, merges cross-source resonance, and quietly lights up when something is actually breaking — no red dots, no API key required.
+
+- 🖥️ Platforms: macOS + Windows
+- 🛠️ Stack: Tauri v2 · Rust · React · Python sidecar · SQLite
+- 🔒 Local-first: zero telemetry, keys stay on your machine
+- 📍 Status: 🟢 Released, installers on GitHub Releases
+
+---
+
 ### 🚂 Cloud-Window Slow Train
 
 A cozy train focus game inspired by *Spirit City*: ride a slow train, mix lo-fi & rain sounds, decorate your carriage, watch the world roll by.
