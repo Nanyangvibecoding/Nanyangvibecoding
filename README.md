@@ -11,8 +11,8 @@
 <div align=center>
 <img src="https://img.shields.io/github/stars/Nanyangvibecoding?style=for-the-badge&label=Stars&labelColor=0B1026&color=F5C542">
 <img src="https://img.shields.io/github/followers/Nanyangvibecoding?style=for-the-badge&label=Followers&labelColor=0B1026&color=E4572E">
-<img src="https://img.shields.io/badge/Repos-6-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
-<img src="https://img.shields.io/badge/Following-14-0B1026?style=for-the-badge&labelColor=0B1026&color=F5C542">
+<img src="https://img.shields.io/badge/Repos-30-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
+<img src="https://img.shields.io/badge/Following-15-0B1026?style=for-the-badge&labelColor=0B1026&color=F5C542">
 <img src="https://streak-stats.demolab.com?user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
 
 </div>
@@ -103,7 +103,7 @@ Notes on statistics, AI tooling & life, updated weekly.
 
 
 
- Last Updated on 01/01/2027 13:03:11 UTC
+ Last Updated on 01/01/2027 13:32:51 UTC
 <!--END_SECTION:waka-->
 
 
@@ -142,6 +142,7 @@ Notes on statistics, AI tooling & life, updated weekly.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
@@ -188,6 +189,8 @@ Notes on statistics, AI tooling & life, updated weekly.
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
 
 > *"Not all those who wander are lost."*
 >
