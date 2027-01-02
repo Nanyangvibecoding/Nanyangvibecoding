@@ -20,19 +20,58 @@
 
 <div align=center><img src="https://raw.githubusercontent.com/Nanyangvibecoding/Nanyangvibecoding/output/snake.svg" alt="贡献蛇"></div>
 
-**我是夜猫子 🦉**，编码时段、本周 AI 用量与正在做的项目每日自动更新，实时数据见 [英文版主页](README.md)。
+<!--START_SECTION:waka-->
+
+**我是夜猫子 🦉** 
+
+```text
+🌞 Morning                1 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
+🌆 Daytime                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌃 Evening                6 commits           ██████░░░░░░░░░░░░░░░░░░░   27.27 % 
+🌙 Night                 15 commits           █████████████████░░░░░░░░   68.18 % 
+```
+
+
+📊 **本周时间都花在** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+🤖 Top AI Model: GPT (71.7%)
+🖥️ Top Editor: Codex Vscode (42.1%)
+🔤 Tokens In: 9.6M
+🔤 Tokens Out: 1.3M
+⚡ Total Tokens: 10.90M
+
+Vibe coding with Antigravity & Codex, tracked by WakaTime.
+```
 
 **正在做**
 
+<!--START_SECTION:now-->
 #### 01 — [FirstSignal](https://github.com/Nanyangvibecoding/FirstSignal)
 
-*极简 AI 垂类信号雷达，支持 macOS 与 Windows。*
+*Minimalist AI-vertical signal radar for macOS & Windows.*
 
-<sub>TypeScript · 更新于 2027 年 1 月 2 日</sub>
+<sub>TypeScript · Updated Jan 02, 2027</sub>
 
-<sub>常驻在线 — [xyf.dpdns.org](https://xyf.dpdns.org) · [博客](https://blog.xyf.dpdns.org)</sub>
+#### 02 — [velvet-dl](https://github.com/Nanyangvibecoding/velvet-dl)
 
-<img src="languages.svg?v=14" width="640" alt="语言占比">
+*VelvetDL — one-click adult video downloader for 11 sites (SexKBJ, SexBJCam, XVideos, XNXX, xHamster, Pornhu…*
+
+<sub>JavaScript · Updated Jan 01, 2027</sub>
+
+<sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>
+<!--END_SECTION:now-->
+
+<img src="languages.svg?v=14" width="640" alt="Language vinyl">
+
+
+
+
+
+ Last Updated on 02/01/2027 13:32:01 UTC
+<!--END_SECTION:waka-->
 
 ### 更多关于我
 

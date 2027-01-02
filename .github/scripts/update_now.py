@@ -13,7 +13,8 @@ for i,r in enumerate(own[:6],1):
     date=datetime.datetime.fromisoformat(r['pushed_at'].replace('Z','+00:00')).strftime('%b %d, %Y')
     blocks.append(f"#### {i:02d} — [{r['name']}]({r['html_url']})\n\n*{desc}*\n\n<sub>{r['language'] or ''} · Updated {date}</sub>")
 body="\n\n".join(blocks)
-s=open('README.md').read()
-new=f"<!--START_SECTION:now-->\n{body}\n\n<sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>\n<!--END_SECTION:now-->"
-s=re.sub(r'<!--START_SECTION:now-->.*?<!--END_SECTION:now-->',new,s,flags=re.S)
-open('README.md','w').write(s); print(body)
+for fn in ('README.md','README.zh-CN.md'):
+ s=open(fn).read()
+ new=f"<!--START_SECTION:now-->\n{body}\n\n<sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>\n<!--END_SECTION:now-->"
+ s=re.sub(r'<!--START_SECTION:now-->.*?<!--END_SECTION:now-->',new,s,flags=re.S)
+ open(fn,'w').write(s); print(body)
