@@ -64,6 +64,8 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 <sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>
 <!--END_SECTION:now-->
 
+<img src="languages.svg" width="640" alt="Language share">
+
 
 
 
