@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/github/followers/Nanyangvibecoding?style=for-the-badge&label=Followers&labelColor=0B1026&color=E4572E">
 <img src="https://img.shields.io/badge/Repos-30-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
 <img src="https://img.shields.io/badge/Following-15-0B1026?style=for-the-badge&labelColor=0B1026&color=F5C542">
-<img src="https://streak-stats.demolab.com?user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
+<img src="https://streak-stats.demolab.com?locale=zh_Hans&user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
 </div>
 
 <div align=center><img src="https://raw.githubusercontent.com/Nanyangvibecoding/Nanyangvibecoding/output/snake.svg" alt="贡献蛇"></div>
@@ -25,25 +25,25 @@
 **我是夜猫子 🦉** 
 
 ```text
-🌞 Morning                1 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-🌆 Daytime                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌃 Evening                6 commits           ██████░░░░░░░░░░░░░░░░░░░   27.27 % 
-🌙 Night                 15 commits           █████████████████░░░░░░░░   68.18 % 
+🌞 早上                1 次提交           █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
+🌆 白天                0 次提交           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌃 傍晚                6 次提交           ██████░░░░░░░░░░░░░░░░░░░   27.27 % 
+🌙 夜里                 15 次提交           █████████████████░░░░░░░░   68.18 % 
 ```
 
 
 📊 **本周时间都花在** 
 
 ```text
-🕑︎ Time Zone: Asia/Shanghai
+🕑︎ 时区: Asia/Shanghai
 
-🤖 Top AI Model: GPT (71.7%)
-🖥️ Top Editor: Codex Vscode (42.1%)
-🔤 Tokens In: 9.6M
-🔤 Tokens Out: 1.3M
-⚡ Total Tokens: 10.90M
+🤖 主力 AI 模型: GPT (71.7%)
+🖥️ 主力编辑器: Codex Vscode (42.1%)
+🔤 输入 Tokens: 9.6M
+🔤 输出 Tokens: 1.3M
+⚡ 总 Tokens: 10.90M
 
-Vibe coding with Antigravity & Codex, tracked by WakaTime.
+用 Antigravity 与 Codex 氛围编程，WakaTime 记录。
 ```
 
 **正在做**
@@ -61,7 +61,7 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 
 <sub>JavaScript · Updated Jan 01, 2027</sub>
 
-<sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>
+<sub>常驻在线 — [xyf.dpdns.org](https://xyf.dpdns.org) · [博客](https://blog.xyf.dpdns.org)</sub>
 <!--END_SECTION:now-->
 
 <img src="languages.svg?v=14" width="640" alt="Language vinyl">
@@ -70,7 +70,7 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 
 
 
- Last Updated on 02/01/2027 13:32:01 UTC
+ Last 更新于 on 02/01/2027 13:32:01 UTC
 <!--END_SECTION:waka-->
 
 ### 更多关于我

@@ -13,11 +13,11 @@ def num(s):
 total=num(tin)+num(tout); total_s=f"{total/1000:.1f}K" if total<1000000 else f"{total/1000000:.2f}M"
 for fn in ('README.md','README.zh-CN.md'):
  s=open(fn).read()
- s=re.sub(r'Top AI Model: .*',f'Top AI Model: {model}',s)
- s=re.sub(r'Top Editor: .*',f'Top Editor: {editor}',s)
- s=re.sub(r'Tokens In: .*',f'Tokens In: {tin}',s)
- s=re.sub(r'Tokens Out: .*',f'Tokens Out: {tout}',s)
- s=re.sub(r'Total Tokens: .*',f'Total Tokens: {total_s}',s)
+ s=re.sub(r'(Top AI Model|主力 AI 模型): .*',lambda m:f'{m.group(1)}: {model}',s)
+ s=re.sub(r'(Top Editor|主力编辑器): .*',lambda m:f'{m.group(1)}: {editor}',s)
+ s=re.sub(r'(Tokens In|输入 Tokens): .*',lambda m:f'{m.group(1)}: {tin}',s)
+ s=re.sub(r'(Tokens Out|输出 Tokens): .*',lambda m:f'{m.group(1)}: {tout}',s)
+ s=re.sub(r'(Total Tokens|总 Tokens): .*',lambda m:f'{m.group(1)}: {total_s}',s)
  now=datetime.datetime.now(datetime.timezone.utc).strftime('%d/%m/%Y %H:%M:%S')
- s=re.sub(r'Last Updated on .*',f'Last Updated on {now} UTC',s)
+ s=re.sub(r'(Last Updated on|最后更新于) .*',lambda m:f'{m.group(1)} {now} UTC',s)
  open(fn,'w').write(s); print(model,editor,tin,tout,total_s)

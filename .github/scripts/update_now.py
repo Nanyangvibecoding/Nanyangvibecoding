@@ -15,6 +15,7 @@ for i,r in enumerate(own[:6],1):
 body="\n\n".join(blocks)
 for fn in ('README.md','README.zh-CN.md'):
  s=open(fn).read()
- new=f"<!--START_SECTION:now-->\n{body}\n\n<sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>\n<!--END_SECTION:now-->"
+ foot='常驻在线 — [xyf.dpdns.org](https://xyf.dpdns.org) · [博客](https://blog.xyf.dpdns.org)' if 'zh' in fn else 'Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)'
+ new=f"<!--START_SECTION:now-->\n{body}\n\n<sub>{foot}</sub>\n<!--END_SECTION:now-->"
  s=re.sub(r'<!--START_SECTION:now-->.*?<!--END_SECTION:now-->',new,s,flags=re.S)
  open(fn,'w').write(s); print(body)
