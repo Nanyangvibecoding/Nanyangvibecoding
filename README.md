@@ -49,10 +49,19 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 **Now Building**
 
 <!--START_SECTION:now-->
-| Updated | Project | What | Stack |
-|---|---|---|---|
-| 2027-01-02 | [FirstSignal](https://github.com/Nanyangvibecoding/FirstSignal) | Minimalist AI-vertical signal radar for macOS & Windows. 133 live sources, custom AI id… | TypeScript |
-| 2027-01-01 | [velvet-dl](https://github.com/Nanyangvibecoding/velvet-dl) | ⬇️ VelvetDL — one-click adult video downloader for 11 sites (SexKBJ, SexBJCam, XVideos,… | JavaScript |
+### 📡 [FirstSignal](https://github.com/Nanyangvibecoding/FirstSignal) · `today 🔥` · ⭐ 1
+
+Minimalist AI-vertical signal radar for macOS & Windows. 133 live sources, custom AI identities, frosted menu bar & local-first. | 常驻桌面托盘的极简 AI 热点雷达
+
+`TypeScript` · last push 2027-01-02
+
+---
+
+### ⬇️ [velvet-dl](https://github.com/Nanyangvibecoding/velvet-dl) · `today 🔥`
+
+⬇️ VelvetDL — one-click adult video downloader for 11 sites (SexKBJ, SexBJCam, XVideos, XNXX, xHamster, Pornhub, Eporner, YouPorn, Sex.com, Porntrex, Netflav). Extension with in-page button, model/list batch selection, popup scanner with thumbnails, queue progress/speed/retry + zero-dependency Node CLI. Click, queue, done. MP4, AES-128.
+
+`JavaScript` · last push 2027-01-01
 
 🌐 Always live: [xyf.dpdns.org](https://xyf.dpdns.org) · ✍️ [Blog](https://blog.xyf.dpdns.org)
 <!--END_SECTION:now-->
