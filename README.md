@@ -64,10 +64,6 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 <sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>
 <!--END_SECTION:now-->
 
-<div align=center>
-<img src="https://raw.githubusercontent.com/Nanyangvibecoding/wakatime-box-runner/main/ai-trend.svg" width="58%" alt="AI Tokens Trend">
-<img src="https://raw.githubusercontent.com/Nanyangvibecoding/wakatime-box-runner/main/languages.svg" width="40%" alt="Languages">
-</div>
 
 
 
