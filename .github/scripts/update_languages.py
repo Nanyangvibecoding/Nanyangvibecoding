@@ -14,26 +14,28 @@ for r in repos:
     except Exception: pass
 total=sum(tot.values()) or 1
 items=[(k,v/total*100) for k,v in tot.most_common(6) if v/total*100>=0.5] or [('TypeScript',42.0),('Python',41.6),('JavaScript',7.5),('Rust',6.1),('CSS',2.0),('HTML',0.7)]
-colors=['#c9973a','#c73e1d','#3a6ea5','#b08968','#7d6ba8','#5a9367']
-legend=''
+# Homepage visual language: Now Building numbering/italic, waka monospace,
+# badge palette deep navy 0B1026 / gold F5C542 / vermilion E4572E.
+rows=''
 for i,(k,p) in enumerate(items):
-    y=132+i*34
-    legend+=f'<text class="muted" x="150" y="{y}" font-size="12">{i+1:02d}</text><rect x="182" y="{y-10}" width="10" height="10" fill="{colors[i%6]}"/><text class="ink" x="204" y="{y}" font-size="18">{k}</text><line class="dots" x1="330" y1="{y-4}" x2="452" y2="{y-4}"/><text class="accent" x="462" y="{y}" font-size="17">{p:.1f}</text>'
-svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340">
+    y=92+i*34
+    rows+=f'<text class="muted mono" x="0" y="{y}" font-size="13">{i+1:02d} —</text>'
+    rows+=f'<text class="ink" x="52" y="{y}" font-size="16" font-weight="600">{k}</text>'
+    rows+=f'<rect class="track" x="208" y="{y-10}" width="300" height="8" rx="4"/>'
+    rows+=f'<rect class="bar{i%3}" x="208" y="{y-10}" width="{max(300*p/100,3):.0f}" height="8" rx="4"/>'
+    rows+=f'<text class="muted mono" x="524" y="{y}" font-size="14">{p:.1f}%</text>'
+svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
 <style>
-text{{font-family:Georgia,'Times New Roman',serif}}
-.ink{{fill:#55504a}} .muted{{fill:#8a7c64}} .accent{{fill:#c73e1d}} .rule{{stroke:#8a7c64;stroke-opacity:.55}} .dots{{stroke:#8a7c64;stroke-opacity:.45;stroke-dasharray:1 4}}
-@media (prefers-color-scheme: light){{.ink{{fill:#1c1a17}} .muted{{fill:#7a6c55}} .rule{{stroke:#1c1a17;stroke-opacity:.35}}}}
-@media (prefers-color-scheme: dark){{.ink{{fill:#ece5d8}} .muted{{fill:#a99c84}} .accent{{fill:#e0653f}} .rule{{stroke:#ece5d8;stroke-opacity:.35}} .dots{{stroke:#a99c84;stroke-opacity:.5}}}}
+text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
+.mono{{font-family:ui-monospace,'Fira Code',Menlo,Consolas,monospace}}
+.ink{{fill:#6e7681}} .muted{{fill:#8b949e}} .track{{fill:#8b949e;fill-opacity:.35}}
+.bar0{{fill:#b07d10}} .bar1{{fill:#c73e1d}} .bar2{{fill:#0B1026}}
+@media (prefers-color-scheme: light){{.ink{{fill:#1f2328}} .muted{{fill:#59636e}} .track{{fill:#eaeef2}}}}
+@media (prefers-color-scheme: dark){{.ink{{fill:#e6edf3}} .muted{{fill:#9198a1}} .track{{fill:#21262d}} .bar0{{fill:#F5C542}} .bar1{{fill:#E4572E}} .bar2{{fill:#5b6db3}}}}
 </style>
-<text class="accent" x="150" y="34" font-size="11" letter-spacing="5">SIDE A — 84 BPM</text>
-<text class="ink" x="148" y="78" font-size="44" font-style="italic">Languages</text>
-<text class="muted" x="150" y="100" font-size="11" letter-spacing="3">TRACKLIST · SIDE A</text>
-<line class="rule" x1="150" y1="112" x2="500" y2="112"/>
-{legend}
-<line class="rule" x1="150" y1="318" x2="500" y2="318"/>
-<text class="muted" x="150" y="336" font-size="11">CAT. NO. KISON-84 · moving at my own pace</text>
-<line x1="530" y1="30" x2="530" y2="310" stroke="#c73e1d" stroke-width="2"/>
-<text class="accent" x="548" y="170" font-size="12" letter-spacing="5" transform="rotate(90 548 170)" text-anchor="middle">SIDE A — 84 BPM</text>
+<text class="ink" x="0" y="24" font-size="20" font-weight="700">Languages</text>
+<rect class="bar1" x="0" y="36" width="44" height="3"/><rect class="bar0" x="48" y="36" width="44" height="3"/>
+<text class="muted" x="0" y="60" font-size="14" font-style="italic">What my repositories are written in, updated daily.</text>
+{rows}
 </svg>'''
 open('languages.svg','w').write(svg); print(items)
