@@ -1,5 +1,7 @@
 <div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C542,50:E4572E,100:0B1026&height=110&section=header&text=&fontColor=D6DEEB" width=100%></div>
 
+<div align="center"><strong>English</strong> | <a href="README.zh-CN.md">简体中文</a></div>
+
 # Hi there!🥁
 
 <div align=center><img src="banner.png" width=500px></div>
