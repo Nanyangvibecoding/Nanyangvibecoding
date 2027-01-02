@@ -36,4 +36,6 @@ text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
 <rect class="bar1" x="0" y="36" width="44" height="3"/><rect class="bar0" x="48" y="36" width="44" height="3"/>
 {rows}
 </svg>'''
-open('languages.svg','w').write(svg); print(items)
+open('languages.svg','w').write(svg)
+open('languages-zh.svg','w').write(svg.replace('>Languages<','>语言占比<'))
+print(items)

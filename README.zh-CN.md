@@ -6,15 +6,15 @@
 
 <div align=center><img src="banner.png" width=500px></div>
 
-<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5C542&center=true&vCenter=true&width=620&lines=Applied+Statistics+Student+%F0%9F%93%8A;Vibe+Coding+with+Antigravity+%26+Codex+%F0%9F%A4%96;Building+%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6+%F0%9F%9A%82;Moving+at+my+own+pace+%F0%9F%A5%81" alt="Typing SVG"></div>
+<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5C542&center=true&vCenter=true&width=620&lines=%E5%BA%94%E7%94%A8%E7%BB%9F%E8%AE%A1%E5%AD%A6%E5%9C%A8%E8%AF%BB%20%F0%9F%93%8A;%E7%94%A8%20Antigravity%20%E4%B8%8E%20Codex%20%E6%B0%9B%E5%9B%B4%E7%BC%96%E7%A8%8B%20%F0%9F%A4%96;%E6%AD%A3%E5%9C%A8%E5%81%9A%E4%BA%91%E7%AA%97%E6%85%A2%E8%BD%A6%20%F0%9F%9A%82;%E6%8C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E8%8A%82%E5%A5%8F%E5%BE%80%E5%89%8D%E8%B5%B0%20%F0%9F%A5%81" alt="打字机"></div>
 
 ## 关于我 👀💦
 
 <div align=center>
-<img src="https://img.shields.io/github/stars/Nanyangvibecoding?style=for-the-badge&label=Stars&labelColor=0B1026&color=F5C542">
-<img src="https://img.shields.io/github/followers/Nanyangvibecoding?style=for-the-badge&label=Followers&labelColor=0B1026&color=E4572E">
-<img src="https://img.shields.io/badge/Repos-30-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
-<img src="https://img.shields.io/badge/Following-15-0B1026?style=for-the-badge&labelColor=0B1026&color=F5C542">
+<img src="https://img.shields.io/github/stars/Nanyangvibecoding?style=for-the-badge&label=%E6%98%9F%E6%A0%87&labelColor=0B1026&color=F5C542">
+<img src="https://img.shields.io/github/followers/Nanyangvibecoding?style=for-the-badge&label=%E5%85%B3%E6%B3%A8%E8%80%85&labelColor=0B1026&color=E4572E">
+<img src="https://img.shields.io/badge/%E4%BB%93%E5%BA%93-30-0B1026?style=for-the-badge&labelColor=0B1026&color=D6DEEB">
+<img src="https://img.shields.io/badge/%E6%AD%A3%E5%9C%A8%E5%85%B3%E6%B3%A8-15-0B1026?style=for-the-badge&labelColor=0B1026&color=F5C542">
 <img src="https://streak-stats.demolab.com?locale=zh_Hans&user=Nanyangvibecoding&hide_border=true&card_width=495&background=0B1026&ring=F5C542&fire=E4572E&currStreakLabel=F5C542&sideLabels=D6DEEB&currStreakNum=D6DEEB&sideNums=D6DEEB&dates=8B93A7">
 </div>
 
@@ -51,26 +51,26 @@
 <!--START_SECTION:now-->
 #### 01 — [FirstSignal](https://github.com/Nanyangvibecoding/FirstSignal)
 
-*Minimalist AI-vertical signal radar for macOS & Windows.*
+*极简 AI 垂直信号雷达，支持 macOS 与 Windows。*
 
-<sub>TypeScript · Updated Jan 02, 2027</sub>
+<sub>TypeScript · 更新于 2027 年 1 月 2 日</sub>
 
 #### 02 — [velvet-dl](https://github.com/Nanyangvibecoding/velvet-dl)
 
-*VelvetDL — one-click adult video downloader for 11 sites (SexKBJ, SexBJCam, XVideos, XNXX, xHamster, Pornhu…*
+*VelvetDL — 11 个站点一键成人视频下载器。*
 
-<sub>JavaScript · Updated Jan 01, 2027</sub>
+<sub>JavaScript · 更新于 2027 年 1 月 1 日</sub>
 
 <sub>常驻在线 — [xyf.dpdns.org](https://xyf.dpdns.org) · [博客](https://blog.xyf.dpdns.org)</sub>
 <!--END_SECTION:now-->
 
-<img src="languages.svg?v=14" width="640" alt="Language vinyl">
+<img src="languages-zh.svg?v=1" width="640" alt="语言占比">
 
 
 
 
 
- Last 更新于 on 02/01/2027 13:32:01 UTC
+ 最后更新于 02/01/2027 13:34:09 UTC
 <!--END_SECTION:waka-->
 
 ### 更多关于我
@@ -87,7 +87,7 @@
 
 ## 🥁 认识虹夏
 
-<div align=center><img src="nijika-card.svg" width="760" alt="伊地知虹夏，我的个人 AI 智能体"></div>
+<div align=center><img src="nijika-card-zh.svg" width="760" alt="伊地知虹夏，我的个人 AI 智能体"></div>
 
 ## 联系我 💬
 
@@ -156,8 +156,8 @@
 
 > *"Not all those who wander are lost."*
 >
-> — **J.R.R. Tolkien**
+> — **J.R.R. 托尔金**
 
-<div align=center><img src="https://komarev.com/ghpvc/?username=Nanyangvibecoding&label=Profile%20Views&color=E4572E&style=flat-square&labelColor=0B1026" alt="Profile Views"></div>
+<div align=center><img src="https://komarev.com/ghpvc/?username=Nanyangvibecoding&label=%E4%B8%BB%E9%A1%B5%E8%AE%BF%E9%97%AE&color=E4572E&style=flat-square&labelColor=0B1026" alt="主页访问量"></div>
 
-<div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:E4572E,100:F5C542&height=120&section=footer&text=Thanks+for+visiting!&fontColor=D6DEEB&fontSize=24" width=100%></div>
+<div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:E4572E,100:F5C542&height=120&section=footer&text=%E8%B0%A2%E8%B0%A2%E6%9D%A5%E8%AE%BF%EF%BC%81&fontColor=D6DEEB&fontSize=24" width=100%></div>
