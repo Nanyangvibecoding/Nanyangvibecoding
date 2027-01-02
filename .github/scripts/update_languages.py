@@ -35,7 +35,6 @@ text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
 </style>
 <text class="ink" x="0" y="24" font-size="20" font-weight="700">Languages</text>
 <rect class="bar1" x="0" y="36" width="44" height="3"/><rect class="bar0" x="48" y="36" width="44" height="3"/>
-<text class="muted" x="0" y="60" font-size="14" font-style="italic">What my repositories are written in, updated daily.</text>
 {rows}
 </svg>'''
 open('languages.svg','w').write(svg); print(items)
