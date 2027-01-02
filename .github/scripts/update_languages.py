@@ -12,7 +12,7 @@ for r in repos:
 total=sum(tot.values()) or 1
 items=[(k,v/total*100) for k,v in tot.most_common(6) if v/total*100>=0.5]
 colors=['#d9a441','#c73e1d','#3a6ea5','#b08968','#7d6ba8','#5a9367']
-cx,cy,R,r=186,180,126,104
+cx,cy,R,r=178,180,112,92
 parts=[];a=-90
 for i,(k,p) in enumerate(items):
     sweep=max(p/100*360-1.2,1);a2=a+sweep
