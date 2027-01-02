@@ -64,7 +64,7 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 <sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>
 <!--END_SECTION:now-->
 
-<img src="https://gh-stats.com/api/Nanyangvibecoding?widgets=languages&theme=midnight" width="420" alt="Top Languages">
+<img src="languages.svg?v=3" width="640" alt="Language vinyl">
 
 
 
