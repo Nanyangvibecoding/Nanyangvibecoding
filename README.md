@@ -48,52 +48,14 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 
 **Now Building**
 
-<table>
-<tr>
-<td width="55%" valign="top">
+<!--START_SECTION:now-->
+| Updated | Project | What | Stack |
+|---|---|---|---|
+| 2027-01-02 | [FirstSignal](https://github.com/Nanyangvibecoding/FirstSignal) | Minimalist AI-vertical signal radar for macOS & Windows. 133 live sources, custom AI id… | TypeScript |
+| 2027-01-01 | [velvet-dl](https://github.com/Nanyangvibecoding/velvet-dl) | ⬇️ VelvetDL — one-click adult video downloader for 11 sites (SexKBJ, SexBJCam, XVideos,… | JavaScript |
 
-### 📡 [FirstSignal 先声](https://github.com/Nanyangvibecoding/FirstSignal)
-
-A minimalist AI signal radar living in your menu bar / system tray. It watches first-party AI sources and open-source communities, merges cross-source resonance, and quietly lights up when something is actually breaking — no red dots, no API key required.
-
-- 🖥️ Platforms: macOS + Windows
-- 🛠️ Stack: Tauri v2 · Rust · React · Python sidecar · SQLite
-- 🔒 Local-first: zero telemetry, keys stay on your machine
-- 📍 Status: 🟢 Released, installers on GitHub Releases
-
----
-
-### 🚂 Cloud-Window Slow Train
-
-A cozy train focus game inspired by *Spirit City*: ride a slow train, mix lo-fi & rain sounds, decorate your carriage, watch the world roll by.
-
-- 🎮 Engine: Godot 4
-- 🧊 Art: Blender
-- 🤖 Built with: Codex + Antigravity
-- 📍 Status: In development, MVP playable, polishing art
-
-`Progress █████░░░░░ 50%`
-
-</td>
-<td width="45%" valign="top">
-
-### 🌐 [xyf.dpdns.org](https://xyf.dpdns.org)
-
-Personal site with a Japanese vinyl record theme, dark by default.
-
-`HTML · CSS · JS · Nginx` · 🟢 Live
-
----
-
-### ✍️ [Blog](https://blog.xyf.dpdns.org)
-
-Notes on statistics, AI tooling & life, updated weekly.
-
-`Python · Markdown` · 🟢 Live
-
-</td>
-</tr>
-</table>
+🌐 Always live: [xyf.dpdns.org](https://xyf.dpdns.org) · ✍️ [Blog](https://blog.xyf.dpdns.org)
+<!--END_SECTION:now-->
 
 <div align=center>
 <img src="https://raw.githubusercontent.com/Nanyangvibecoding/wakatime-box-runner/main/ai-trend.svg" width="58%" alt="AI Tokens Trend">
