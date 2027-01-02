@@ -19,11 +19,10 @@ items=[(k,v/total*100) for k,v in tot.most_common(6) if v/total*100>=0.5] or [('
 rows=''
 for i,(k,p) in enumerate(items):
     y=92+i*34
-    rows+=f'<text class="muted mono" x="0" y="{y}" font-size="13">{i+1:02d} —</text>'
-    rows+=f'<text class="ink" x="52" y="{y}" font-size="16" font-weight="600">{k}</text>'
-    rows+=f'<rect class="track" x="208" y="{y-10}" width="300" height="8" rx="4"/>'
-    rows+=f'<rect class="bar{i%3}" x="208" y="{y-10}" width="{max(300*p/100,3):.0f}" height="8" rx="4"/>'
-    rows+=f'<text class="muted mono" x="524" y="{y}" font-size="14">{p:.1f}%</text>'
+    rows+=f'<text class="ink" x="0" y="{y}" font-size="16" font-weight="600">{k}</text>'
+    rows+=f'<rect class="track" x="156" y="{y-10}" width="300" height="8" rx="4"/>'
+    rows+=f'<rect class="bar{i%3}" x="156" y="{y-10}" width="{max(300*p/100,3):.0f}" height="8" rx="4"/>'
+    rows+=f'<text class="muted mono" x="472" y="{y}" font-size="14">{p:.1f}%</text>'
 svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
 <style>
 text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
