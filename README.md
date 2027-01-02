@@ -64,7 +64,7 @@ Vibe coding with Antigravity & Codex, tracked by WakaTime.
 <sub>Always live — [xyf.dpdns.org](https://xyf.dpdns.org) · [Blog](https://blog.xyf.dpdns.org)</sub>
 <!--END_SECTION:now-->
 
-<img src="languages.svg?v=2" width="640" alt="Language share">
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Nanyangvibecoding&layout=donut&langs_count=6&bg_color=0B1026&title_color=F5C542&text_color=D6DEEB&hide_border=true" width="420" alt="Top Languages">
 
 
 
